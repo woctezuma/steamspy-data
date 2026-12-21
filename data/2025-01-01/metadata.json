@@ -1,0 +1,8 @@
+{
+    "snapshot_date": "2025-01-01",
+    "source": "https://steamspy.com/api.php",
+    "page_count": 80,
+    "row_count": 79811,
+    "unique_appid_count": 75814,
+    "duplicate_row_count": 3997
+}
